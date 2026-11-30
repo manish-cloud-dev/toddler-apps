@@ -13,4 +13,4 @@ jobs:
     with:
       gradle-tasks: 'testDebugUnitTest assembleDebug'
       artifact-path: 'app/build/outputs/apk/debug/app-debug.apk'
-    # secrets: inherit  # Uncomment if you pass signing secrets
+    # secrets: inherit  # Uncomment if you pass signing secrets ok
